@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Build & Run WSL",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "wsl bash -c 'cmake -B build -DCMAKE_BUILD_TYPE=Debug && cmake --build build -j && ./build/zc_pool'"
+        }
+    ]
+}
